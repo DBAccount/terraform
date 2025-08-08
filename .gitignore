@@ -1,0 +1,12 @@
+# Ignore Terraform local state & cache
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Ignore crash logs
+crash.log
+crash.*.log
+
+# Ignore variable files
+*.tfvars
+*.tfvars.json
