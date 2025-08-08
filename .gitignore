@@ -10,3 +10,5 @@ crash.*.log
 # Ignore variable files
 *.tfvars
 *.tfvars.json
+
+/envs/staging/.terraform
